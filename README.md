@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Ronald Arias Manrique 👋</h1>
+<h1 align="center">Hola, soy Ronald Alexis Arias Manrique 👋</h1>
 <h3 align="center">Ingeniero de Sistemas · Desarrollador Full Stack</h3>
 
 <p align="center">
