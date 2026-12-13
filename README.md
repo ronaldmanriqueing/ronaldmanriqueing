@@ -15,7 +15,7 @@
 - Trabajo con **Java/Spring Boot, .NET, Node.js, Angular y React**, bases de datos SQL y NoSQL, y **CI/CD con Azure DevOps y GitHub Actions**.
 - Construyo **microservicios** contenerizados con **Docker**, desplegados en **Kubernetes** y **Azure**, con infraestructura como código (**Terraform**, **Bicep**).
 - Desarrollo soluciones de **IA con LLMs**: agentes autónomos y servidores **MCP (Model Context Protocol)** que conectan modelos como **Claude** con sistemas reales, con validación de entradas y aprobación humana en las acciones críticas.
-- Me interesa la calidad del software: pruebas unitarias, de integración y de rendimiento.
+- Me interesa la **inteligencia artificial aplicada**: agentes con LLMs y automatización de procesos de negocio con IA.
 - 🌎 Inglés: B1.
 
 ---
