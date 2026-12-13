@@ -14,6 +14,7 @@
 - Experiencia desarrollando aplicaciones web **full stack** y **APIs REST** en los sectores fintech, energía y educación.
 - Trabajo con **Java/Spring Boot, .NET, Node.js, Angular y React**, bases de datos SQL y NoSQL, y **CI/CD con Azure DevOps y GitHub Actions**.
 - Construyo **microservicios** contenerizados con **Docker**, desplegados en **Kubernetes** y **Azure**, con infraestructura como código (**Terraform**, **Bicep**).
+- Desarrollo soluciones de **IA con LLMs**: agentes autónomos y servidores **MCP (Model Context Protocol)** que conectan modelos como **Claude** con sistemas reales, con validación de entradas y aprobación humana en las acciones críticas.
 - Me interesa la calidad del software: pruebas unitarias, de integración y de rendimiento.
 - 🌎 Inglés: B1.
 
@@ -52,6 +53,13 @@
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 
+**Inteligencia artificial**
+
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-111111?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square)
+![Agentes de IA](https://img.shields.io/badge/Agentes_de_IA-FF6F00?style=flat-square)
+
 **Mensajería y bases de datos**
 
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
@@ -89,6 +97,8 @@
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
+| [**asistente-bancario-mcp-dotnet**](https://github.com/ronaldmanriqueing/asistente-bancario-mcp-dotnet) | 🤖 Asistente bancario con IA: servidor MCP con saldos, movimientos, detección de fraude por reglas, simulador de crédito y transferencias con aprobación humana, usado por un agente con Claude. | .NET 10 · C# · MCP · Claude API · xUnit |
+| [**agente-revisor-codigo-mcp**](https://github.com/ronaldmanriqueing/agente-revisor-codigo-mcp) | 🤖 Agente de IA autónomo que revisa cambios de código: investiga con herramientas MCP, verifica el análisis estático y entrega una revisión lista para un Pull Request. | TypeScript · Node.js · MCP · Claude API · Vitest |
 | [**productos-springboot-k8s**](https://github.com/ronaldmanriqueing/productos-springboot-k8s) | Microservicio de catálogo listo para la nube: Docker, Kubernetes con autoescalado e infraestructura en Azure como código. | Java 21 · Spring Boot · PostgreSQL · Docker · Kubernetes · Terraform · Azure AKS |
 | [**notificaciones-eventos-dotnet**](https://github.com/ronaldmanriqueing/notificaciones-eventos-dotnet) | Microservicios orientados a eventos con reintentos y cola de mensajes fallidos. | .NET 10 · RabbitMQ · Docker · Helm · Bicep · Azure DevOps |
 | [**transacciones-api-dotnet**](https://github.com/ronaldmanriqueing/transacciones-api-dotnet) | API REST de giros, recaudos y pagos con cálculo de comisiones y flujo de estados. | .NET 10 · C# · xUnit · GitHub Actions |
