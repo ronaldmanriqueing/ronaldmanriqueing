@@ -97,8 +97,8 @@
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| [**asistente-bancario-mcp-dotnet**](https://github.com/ronaldmanriqueing/asistente-bancario-mcp-dotnet) | 🤖 Asistente bancario con IA: servidor MCP con saldos, movimientos, detección de fraude por reglas, simulador de crédito y transferencias con aprobación humana, usado por un agente con Claude. | .NET 10 · C# · MCP · Claude API · xUnit |
-| [**agente-revisor-codigo-mcp**](https://github.com/ronaldmanriqueing/agente-revisor-codigo-mcp) | 🤖 Agente de IA autónomo que revisa cambios de código: investiga con herramientas MCP, verifica el análisis estático y entrega una revisión lista para un Pull Request. | TypeScript · Node.js · MCP · Claude API · Vitest |
+| [**asistente-bancario-mcp-dotnet**](https://github.com/ronaldmanriqueing/asistente-bancario-mcp-dotnet) | Asistente bancario con IA: servidor MCP con saldos, movimientos, detección de fraude por reglas, simulador de crédito y transferencias con aprobación humana, usado por un agente con Claude. | .NET 10 · C# · MCP · Claude API · xUnit |
+| [**agente-revisor-codigo-mcp**](https://github.com/ronaldmanriqueing/agente-revisor-codigo-mcp) | Agente de IA autónomo que revisa cambios de código: investiga con herramientas MCP, verifica el análisis estático y entrega una revisión lista para un Pull Request. | TypeScript · Node.js · MCP · Claude API · Vitest |
 | [**productos-springboot-k8s**](https://github.com/ronaldmanriqueing/productos-springboot-k8s) | Microservicio de catálogo listo para la nube: Docker, Kubernetes con autoescalado e infraestructura en Azure como código. | Java 21 · Spring Boot · PostgreSQL · Docker · Kubernetes · Terraform · Azure AKS |
 | [**notificaciones-eventos-dotnet**](https://github.com/ronaldmanriqueing/notificaciones-eventos-dotnet) | Microservicios orientados a eventos con reintentos y cola de mensajes fallidos. | .NET 10 · RabbitMQ · Docker · Helm · Bicep · Azure DevOps |
 | [**transacciones-api-dotnet**](https://github.com/ronaldmanriqueing/transacciones-api-dotnet) | API REST de giros, recaudos y pagos con cálculo de comisiones y flujo de estados. | .NET 10 · C# · xUnit · GitHub Actions |
