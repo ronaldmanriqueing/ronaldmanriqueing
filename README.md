@@ -93,7 +93,7 @@
 
 ---
 
-### 🚀 Proyectos destacados
+### Proyectos destacados
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
